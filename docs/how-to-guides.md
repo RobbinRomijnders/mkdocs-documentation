@@ -6,8 +6,8 @@ You have two numbers and you need to add them together. You're in luck! The `cal
 
 Download the code from this GitHub repository and place the `calculator/` folder in the same directory as your Python script:
 
-```{bash}
-mkdocs-documentation/
+``` bash
+your_project/
 │
 ├── calculator/
 │   ├── __init__.py
@@ -18,14 +18,14 @@ mkdocs-documentation/
 
 Inside of `your_script.py` you can now import the `add()` function from the `calculator.calculations` module:
 
-```{python}
+``` py
 # your_script.py
 from calculator.calculations import add
 ```
 
 After you've imported the function, you can use it to add any two numbers that you need to add:
 
-```{python}
+``` py
 # your_script.py
 from calculator.calculations import add
 
