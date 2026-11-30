@@ -3,7 +3,17 @@ channels:
   - conda-forge
   - defaults
 dependencies:
-  - python=3.12
-  - pip
+  - matplotlib
   - mkdocstrings-python
+  - numpy
+  - pandas
+  - polars
+  - pip
+  - pytest
+  - python=3.12
+  - ruff
+  - scikit-learn
+  - scipy
+  - seaborn
+  - statsmodels
   - zensical
