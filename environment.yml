@@ -1,0 +1,10 @@
+name: mkdocs-documentation
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - mkdocs
+  - mkdocs-material
+  - mkdocstrings-python
